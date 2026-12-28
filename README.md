@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/pavanpoojary348/leetcode/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/pavanpoojary348/leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0485-max-consecutive-ones](https://github.com/pavanpoojary348/leetcode/tree/master/0485-max-consecutive-ones) |
+| [0875-koko-eating-bananas](https://github.com/pavanpoojary348/leetcode/tree/master/0875-koko-eating-bananas) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/pavanpoojary348/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/pavanpoojary348/leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Hash Table
@@ -88,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/pavanpoojary348/leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/pavanpoojary348/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/pavanpoojary348/leetcode/tree/master/0268-missing-number) |
+| [0875-koko-eating-bananas](https://github.com/pavanpoojary348/leetcode/tree/master/0875-koko-eating-bananas) |
 ## Bit Manipulation
 |  |
 | ------- |
